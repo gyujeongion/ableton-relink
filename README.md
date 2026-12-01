@@ -1,5 +1,7 @@
 # ableton-relink
 
+> **Moved to [alskit](https://github.com/gyujeongion/alskit).** This tool is now `alskit relink`, together with stems-to-set, mix prep and vocal tools, as one CLI and Claude Code plugin. This repository is archived.
+
 Find and relink the missing samples of Ableton Live sets, from local folders or a remote machine (NAS, another Mac) over SSH.
 
 ![demo](demo/demo.gif)
